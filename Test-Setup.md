@@ -11,7 +11,7 @@ For the MCU OTA upload test I connected the ESP to Seeeduino Lotus. It is an Uno
 
 For the SoftwareSerial test the ESP was connected to D6+D7 Grove connector.
 
-To test the SPI build of WiFi Link, I bought a Wemos D1 mini, because it breaks out the esp8266 pins including the HSPI pins.
+To test the SPI build of WiFi Link, I bought a Wemos D1 mini clone, because it breaks out the esp8266 pins including the HSPI pins. I connected it with a Nano clone. I did not solder the header of ICSP, so I connected the SPI pins to D labeled equivalents.
 
 [[/images/wemos-nano-spi.jpg|wemos-nano-spi.jpg]]
 
@@ -19,7 +19,7 @@ The SPI connection takes a lot of pins.
 
 [[/images/uno-wemos-spi_bb.png|uno-wemos-spi_bb.png]]
 
-SPI pins are on the ICSP header of UNO (digital pins 11, 12, 13)
+SPI pins are on the ICSP header of UNO/Mega/Nano (digital pins 11, 12, 13).
 Pin 10 is needed as SPI SLAVESELECT and pin 7 is used by WiFi Link as SLAVEREADY signal from the esp8266 GPIO pin 5. 
 For ATmega OTA upload GPIO pin 4 of esp8266 is used to reset the ATmega. Pin 4 of Atmega is connected to esp8266 GPIO 16 for use with ATmega OTA upload to set esp8266 as SPI master (yet not implemented in WiFi Link library).
 
