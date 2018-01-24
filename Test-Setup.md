@@ -21,5 +21,5 @@ The SPI connection takes a lot of pins.
 
 SPI pins are on the ICSP header of UNO/Mega/Nano (digital pins 11, 12, 13).
 Pin 10 is needed as SPI SLAVESELECT and pin 7 is used by WiFi Link as SLAVEREADY signal from the esp8266 GPIO pin 5 (D1). 
-For ATmega OTA upload GPIO pin 4 of esp8266 is used to reset the ATmega.
+For ATmega OTA upload GPIO pin 4 (D2) of esp8266 is used to reset the ATmega.
 
