@@ -15,7 +15,7 @@ For the SoftwareSerial test the ESP was connected to D6+D7 Grove connector.
 
 To test the SPI build of WiFi Link, I bought a Wemos D1 mini clone, because it breaks out the esp8266 pins including the HSPI pins. I connected it with a Nano clone with level conversion. I did not solder the header of ICSP on Nano, so I connected the SPI pins to D labeled equivalents.
 
-[[/images/wemos-nano-spi.jpg|wemos-nano-ls-spi.jpg]]
+[[/images/wemos-nano-ls-spi.jpg|wemos-nano-ls-spi.jpg]]
 
 The SPI connection takes a lot of pins, but it is the same with Ethernet and WiFi shield.
 
