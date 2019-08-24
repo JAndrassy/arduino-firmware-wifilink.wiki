@@ -15,6 +15,13 @@ Setup with Nano:
 
 [[/images/nano-esp12f.png|nano-esp12f.png]]
 
+MKR Zero with esp-01S:
+
+[[/images/mkrzero-esp-01s.jpg|mkrzero-esp-01s.jpg]]
+
+The MKR Zero is a 3.3 V board. The esp-01S doesn't require EN/CH-PD and io0 wiring like the esp-01. I made a hole in the breadboard for the 4 middle pins of the esp-01S. 
+
+
 ### SPI connection
 
 To test the SPI build of WiFi Link, I bought a Wemos D1 mini clone, because it breaks out the esp8266 pins including the HSPI pins. I connected it with a Nano clone with level conversion. I did not solder the header of ICSP on Nano, so I connected the SPI pins to D labeled equivalents.
